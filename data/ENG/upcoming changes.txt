@@ -12,9 +12,9 @@ GBR will be formally created about 12 months after legislation (published 2025-1
 		West Midlands Trains     (LN, WM)	01 Feb 2026 <- moved from NR to GBR
 		Govia Thameslink Railway (TL,SN,GX,GN)	31 May 2026 <- moved from NR to GBR
 		Chiltern Railways        (CH)   	20 Sep 2026 <- moved from NR to GBR
-		Great Western Railway    (GW)   	13 Dec 2026
+		Great Western Railway    (GW)   	13 Dec 2026 <- moved from NR to GBR
 		Avanti West Coast        (VT)   	07 Mar 2027
-		East Midlands Railway    (EM)   	18 Oct 2026 (contract end date)
+		East Midlands Railway    (EM)   	30 May 2027
 		CrossCountry             (XC)   	15 Oct 2027 (contract end date)
 		London North Eastern Railway (GR)	already Dft
 		Northern Trains          (NT)   	already Dft
@@ -27,7 +27,7 @@ GBR will be formally created about 12 months after legislation (published 2025-1
 		Great British Railways | East Midlands	(tbc)
 		Great British Railways | Gatwick Express
 		Great British Railways | Great Northern
-		Great British Railways | Great Western
+		Great British Railways | Great Western		a train with the livery exists
 		Great British Railways | Island Line
 		Great British Railways | LNER
 		Great British Railways | Northern
@@ -69,7 +69,7 @@ GBR will be formally created about 12 months after legislation (published 2025-1
 
 INFRASTRUCTURE
 
-South Wales Metro to come into being officially at some point, but when?
+South Wales Metro to come into being officially at some point, but when? 4tph to the heads of the valleys to be rolled out during 2027, waiting on the rolling stock. Suggest the move when that's complete, though there's the Butetown branch issue...
 
 New Station timeline (includes stations on new tracks). Only under construction stations listed
 
@@ -113,7 +113,7 @@ Metro / Light Rail
 OPERATIONS
 
 Dec 2026 Timetable change
-	AW	West Wales Line extended every two hours to Bristol Temple Meads
+	AW	West Wales Line extended every two hours to Bristol Temple Meads (done)
 	Anglia	
 	CH	through Stratford services restored at very low frequencies	(no TM change)
 	CS	
@@ -135,8 +135,8 @@ Dec 2026 Timetable change
 	SR	
 	SW	
 	SX	
-	TL	Luton-Rainham -> Kentish Town-Rainham	(drafted)
-	TL	St Albans->Mitcham->Sutton -> Luton->Mitcham->Sutton; Sutton->Wimbledon->St Albans -> Sutton->Wimbledon->Luton	(drafted, TLSut becomes TLMit and TLWim added)
+	TL	Luton-Rainham -> Kentish Town-Rainham	(done)
+	TL	St Albans->Mitcham->Sutton -> Luton->Mitcham->Sutton; Sutton->Wimbledon->St Albans -> Sutton->Wimbledon->Luton	(done)
 	TP	
 	VT	
 	XC	more glasgow services (enough to justify extension?) from Spring

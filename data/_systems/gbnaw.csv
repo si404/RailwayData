@@ -27,6 +27,7 @@ gbnaw;ENG;WreCreLn;;;Wrecsam - Crewe Line;eng.wrecreln;CheCreLn
 gbnaw;ENG;CamLn;;;Cambrian Line;eng.camln;
 gbnaw;WLS;CamLn;;;Cambrian Line;wls.camln;
 gbnaw;WLS;CamCoaLn;;;Cambrian Coast Line;wls.camcoaln;
+gbnaw;ENG;WWalLn;;;West Wales Line;eng.wwalln;
 gbnaw;WLS;WWalLn;;;West Wales Line (Milford Haven);wls.wwalln;
 gbnaw;WLS;WWalLn;;Fis;West Wales Line (Fishguard);wls.wwallnfis;
 gbnaw;WLS;WWalLn;;Pem;West Wales Line (Pembroke Dock);wls.wwallnpem;SwanLn

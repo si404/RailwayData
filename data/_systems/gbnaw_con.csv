@@ -7,7 +7,7 @@ gbnaw;BirLlaLn;;Birmingham - Llandudno Line;eng.birllaln,wls.birllalnwre,eng.bir
 gbnaw;WreCreLn;;Wrescam - Crewe Line;wls.wrecreln,eng.wrecreln
 gbnaw;CamLn;;Cambrian Line;eng.camln,wls.camln
 gbnaw;CamCoaLn;;Cambrian Coast Line;wls.camcoaln
-gbnaw;WWalLn;;West Wales Line (Milford Haven);wls.wwalln
+gbnaw;WWalLn;;West Wales Line (Milford Haven);eng.wwalln,wls.wwalln
 gbnaw;WWalLn;;West Wales Line (Fishguard);wls.wwallnfis
 gbnaw;WWalLn;;West Wales Line (Pembroke Dock);wls.wwallnpem
 gbnaw;SevShoLn;;Severn Shores Line;eng.sevsholn,wls.sevsholn

@@ -1,7 +1,7 @@
 StAlbCity http://www.openstreetmap.org/?lat=51.750428&lon=-0.327659
 +X209841 http://www.openstreetmap.org/?lat=51.734989&lon=-0.319033
 +X757903 http://www.openstreetmap.org/?lat=51.703590&lon=-0.325599
-Rad +Rad_1 http://www.openstreetmap.org/?lat=51.685262&lon=-0.317016
+Rad http://www.openstreetmap.org/?lat=51.685262&lon=-0.317016
 ElsBor http://www.openstreetmap.org/?lat=51.652124&lon=-0.279336
 MillHillBdwy http://www.openstreetmap.org/?lat=51.612620&lon=-0.248909
 +X925546 http://www.openstreetmap.org/?lat=51.599560&lon=-0.237193
@@ -17,7 +17,7 @@ StPanInt http://www.openstreetmap.org/?lat=51.532595&lon=-0.126987
 +X883932 http://www.openstreetmap.org/?lat=51.530608&lon=-0.120302
 +X321572 http://www.openstreetmap.org/?lat=51.527669&lon=-0.114359
 +X394790 http://www.openstreetmap.org/?lat=51.523346&lon=-0.107819
-Far +Far_1 http://www.openstreetmap.org/?lat=51.519959&lon=-0.104558
+Far http://www.openstreetmap.org/?lat=51.519959&lon=-0.104558
 CityTha http://www.openstreetmap.org/?lat=51.515131&lon=-0.103565
 LonBla http://www.openstreetmap.org/?lat=51.509993&lon=-0.103281
 +DIV_Bri http://www.openstreetmap.org/?lat=51.505066&lon=-0.102552
@@ -33,22 +33,15 @@ Str http://www.openstreetmap.org/?lat=51.425959&lon=-0.131318
 +DIV_NbyS http://www.openstreetmap.org/?lat=51.424638&lon=-0.133724
 +DIV_SutN http://www.openstreetmap.org/?lat=51.420162&lon=-0.139067
 +DIV_Lp http://www.openstreetmap.org/?lat=51.419295&lon=-0.140314
-MitEas http://www.openstreetmap.org/?lat=51.407354&lon=-0.154876
-+X331459 http://www.openstreetmap.org/?lat=51.394617&lon=-0.160933
-MitJct http://www.openstreetmap.org/?lat=51.392806&lon=-0.157580
-+X783674 http://www.openstreetmap.org/?lat=51.392259&lon=-0.155134
-Hac http://www.openstreetmap.org/?lat=51.378029&lon=-0.153720
-Car http://www.openstreetmap.org/?lat=51.368575&lon=-0.166380
-Sut http://www.openstreetmap.org/?lat=51.359735&lon=-0.190625
-+DIV_SutS http://www.openstreetmap.org/?lat=51.359279&lon=-0.193806
-+X886309 http://www.openstreetmap.org/?lat=51.359030&lon=-0.201262
-WestSut http://www.openstreetmap.org/?lat=51.366201&lon=-0.204513
-SutCom http://www.openstreetmap.org/?lat=51.375427&lon=-0.196110
-StHel http://www.openstreetmap.org/?lat=51.389447&lon=-0.198864
-MorSou http://www.openstreetmap.org/?lat=51.395676&lon=-0.199256
-SouMer http://www.openstreetmap.org/?lat=51.403317&lon=-0.205522
-WimCha http://www.openstreetmap.org/?lat=51.410232&lon=-0.214770
-Wim http://www.openstreetmap.org/?lat=51.422005&lon=-0.205189
-HayRd http://www.openstreetmap.org/?lat=51.425352&lon=-0.188353
 Too http://www.openstreetmap.org/?lat=51.419851&lon=-0.161321
-LOOP http://www.openstreetmap.org/?lat=51.419295&lon=-0.140314
+HayRd http://www.openstreetmap.org/?lat=51.425352&lon=-0.188353
+Wim http://www.openstreetmap.org/?lat=51.422005&lon=-0.205189
+WimCha http://www.openstreetmap.org/?lat=51.410232&lon=-0.214770
+SouMer http://www.openstreetmap.org/?lat=51.403317&lon=-0.205522
+MorSou http://www.openstreetmap.org/?lat=51.395676&lon=-0.199256
+StHel http://www.openstreetmap.org/?lat=51.389447&lon=-0.198864
+SutCom http://www.openstreetmap.org/?lat=51.375427&lon=-0.196110
+WestSut http://www.openstreetmap.org/?lat=51.366201&lon=-0.204513
++X886309 http://www.openstreetmap.org/?lat=51.359030&lon=-0.201262
++DIV_SutS http://www.openstreetmap.org/?lat=51.359279&lon=-0.193806
+Sut http://www.openstreetmap.org/?lat=51.359735&lon=-0.190625
