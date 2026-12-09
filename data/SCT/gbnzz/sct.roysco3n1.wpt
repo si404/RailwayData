@@ -8,7 +8,7 @@ EdiWav http://www.openstreetmap.org/?lat=55.952197&lon=-3.188674
 +SKIP_Dal http://www.openstreetmap.org/?lat=55.986254&lon=-3.381536
 +SKIP_NorQue http://www.openstreetmap.org/?lat=56.012412&lon=-3.394647
 +X474192 http://www.openstreetmap.org/?lat=56.023554&lon=-3.405097
-+SKIP_Invk +SKIP_Inv http://www.openstreetmap.org/?lat=56.035184&lon=-3.395376
++SKIP_Invk http://www.openstreetmap.org/?lat=56.035184&lon=-3.395376
 +DIV_Cow http://www.openstreetmap.org/?lat=56.037294&lon=-3.395827
 +SKIP_DalBay http://www.openstreetmap.org/?lat=56.042280&lon=-3.367181
 +SKIP_Abe http://www.openstreetmap.org/?lat=56.054773&lon=-3.301005

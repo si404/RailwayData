@@ -431,6 +431,7 @@ gbncc;GBR;(Great British Railways) c2c;TMgreen;2;preview
 gbnch;GBR;(Great British Railways) Chiltern Railways;TMgreen;2;preview
 gbnle;GBR;(Great British Railways) Greater Anglia;TMgreen;2;preview
 gbngn;GBR;(Great British Railways) Great Northern;TMgreen;2;preview
+gbngw;GBR;(Great British Railways) Great Western Railway;TMgreen;2;preview
 gbnln;GBR;(Great British Railways) London Northwestern Railway;TMgreen;2;preview
 gbnse;GBR;(Great British Railways) Southeastern;TMgreen;2;preview
 gbnsn;GBR;(Great British Railways) Southern;TMgreen;2;preview
@@ -438,7 +439,6 @@ gbnsw;GBR;(Great British Railways) South Western Railway;TMgreen;2;preview
 gbntl;GBR;(Great British Railways) Thameslink;TMdarkgreen;2;preview
 gbnwm;GBR;(Great British Railways) West Midlands Railway;TMgreen;2;preview
 gbnem;GBR;(National Rail) East Midlands Railway;TMgreen;2;preview
-gbngw;GBR;(National Rail) Great Western Railway;TMgreen;2;preview
 gbnnr;GBR;(National Rail) Northern;TMgreen;2;preview
 gbntp;GBR;(National Rail) TransPennine Express;TMgreen;2;preview
 gbnaw;GBR;Transport for Wales Rail;TMdarkgreen;2;preview

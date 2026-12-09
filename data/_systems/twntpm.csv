@@ -1,8 +1,8 @@
 systemName;region;route;banner;abbrev;city;root;altRouteNames
-twntpm;TWN;BR;;;Taipei Metro: Wenhu (Brown) line;twn.tpbr;BroLn
-twntpm;TWN;R;;;Taipei Metro: Tamsui–Xinyi (Red) line;twn.tpr;RedLn
+twntpm;TWN;BR;;;Taipei Metro: Wenhu (Brown) line;twn.tpbr;
+twntpm;TWN;R;;;Taipei Metro: Tamsui–Xinyi (Red) line;twn.tpr;
 twntpm;TWN;R;A;;Taipei Metro: Xinbeitou branch line;twn.tpra;
-twntpm;TWN;G;;;Taipei Metro: Songshan–Xindian (Green) line;twn.tpg;GreLn
+twntpm;TWN;G;;;Taipei Metro: Songshan–Xindian (Green) line;twn.tpg;
 twntpm;TWN;G;A;;Taipei Metro: Xiaobitan branch line;twn.tpga;
 twntpm;TWN;O;;Hui;Taipei Metro: Zhonghe–Xinlu (Orange) line, Huilong branch;twn.tpohui;
 twntpm;TWN;O;;Luz;Taipei Metro: Zhonghe–Xinlu (Orange) line, Luzhou branch;twn.tpoluz;
